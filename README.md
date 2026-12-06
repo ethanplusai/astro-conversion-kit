@@ -24,6 +24,9 @@ That is the whole job. The agent installs the skills, asks you one message of qu
 with a stated default: where the repo goes, which host, how forms are handled), and runs to a pull
 request without stopping again. Answer "defaults" and it picks every default.
 
+To try it online without local setup, [run the conversion workflow in your browser](https://socialistic.ai/en/skill/astro-conversion-kit-6f134b?utm_source=github&utm_medium=readme&utm_campaign=20261203-trending-skills-active-repos&utm_content=hyperlink)
+to go from a site URL through intake to `docs/plan.md` and contact sheets.
+
 To install the skills first, into any agent that reads Agent Skills:
 
 ```
